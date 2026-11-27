@@ -1,4 +1,4 @@
-# BBK9588-reBBasic
+# BBK9588-reBBasic  优化性能，增加音频播放功能
 
 [![CI](https://github.com/9588A9588/BBK9588-reBBasic/actions/workflows/ci.yml/badge.svg)](https://github.com/9588A9588/BBK9588-reBBasic/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/9588A9588/BBK9588-reBBasic?display_name=tag)](https://github.com/9588A9588/BBK9588-reBBasic/releases)
